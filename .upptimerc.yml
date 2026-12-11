@@ -13,7 +13,7 @@ workflowSchedule:
   summary: "0 0 * * *"
   updateTemplate: "0 0 * * *"
   updates: "0 3 * * *"
-  uptime: "7 1/2 * * *"
+  uptime: "7 1/6 * * *"
 
 sites:
   - name: hellstack.dev
